@@ -1,35 +1,29 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#160d06">
-<title>WIN86 Customer Service</title>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100b08"><title>WIN86 Customer Service</title>
 <style>
-*{box-sizing:border-box}
-html,body{margin:0;width:100%;height:100%;background:#160d06}
-body{display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:Arial,"Noto Sans SC",sans-serif}
-.stage{position:relative;width:min(100vw,56.25vh);height:min(177.7778vw,100vh);aspect-ratio:9/16;overflow:hidden;background:#160d06}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#100b08}
+body{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:Arial,"Noto Sans SC",sans-serif}
+.stage{position:relative;width:min(100vw,66.6667vh);height:min(150vw,100vh);aspect-ratio:2/3;overflow:hidden;background:#100b08}
 .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
-.hotspot{position:absolute;left:5.2%;width:60.2%;display:block;border:0;border-radius:999px;outline:none;background:transparent;isolation:isolate}
-.chat{top:44.0%;height:11.0%}
-.whatsapp{top:56.8%;height:12.5%}
-.hotspot:focus-visible{outline:2px solid rgba(255,231,166,.95);outline-offset:3px}
-.hotspot::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 9px 2px rgba(255,194,73,.34),0 0 18px 4px rgba(255,173,42,.20);opacity:.55;animation:softBreath 3.2s ease-in-out infinite;pointer-events:none}
-.whatsapp::before{animation-delay:1.6s}
-@keyframes softBreath{
-  0%,100%{opacity:.35;box-shadow:0 0 6px 1px rgba(255,194,73,.22),0 0 12px 2px rgba(255,173,42,.12)}
-  50%{opacity:1;box-shadow:0 0 13px 3px rgba(255,218,132,.58),0 0 25px 7px rgba(255,173,42,.34)}
-}
-@media(prefers-reduced-motion:reduce){.hotspot::before{animation:none!important}}
-@media(min-aspect-ratio:9/16){.stage{height:100vh;width:56.25vh}}
-</style>
-</head>
-<body>
-<main class="stage" aria-label="WIN86 customer service">
-  <img class="poster" src="background.png" alt="皇家酒店风格客服入口">
-  <a class="hotspot chat" href="https://tawk.to/chat/6b180d61f846d343cd78708b/1k9av8i3p" target="_blank" rel="noopener noreferrer" aria-label="打开在线客服 Live Chat"></a>
-  <a class="hotspot whatsapp" href="https://wa.me/601126112500?text=Hi%20boss,%20wan%20join%20WIN86." target="_blank" rel="noopener noreferrer" aria-label="通过 WhatsApp 联系客服"></a>
-</main>
-</body>
-</html>
+.service-btn{position:absolute;left:4.5%;width:48.5%;height:8.2%;display:flex;align-items:center;justify-content:center;gap:3.5%;padding:0 3%;border:1.5px solid rgba(255,218,143,.96);border-radius:999px;text-decoration:none;color:#fff5d8;background:linear-gradient(180deg,rgba(39,25,14,.96),rgba(12,9,7,.97));box-shadow:inset 0 1px 0 rgba(255,244,211,.32),inset 0 -3px 8px rgba(0,0,0,.65);animation:goldBreath 3.4s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.chat{top:43.5%}.whatsapp{top:54.3%;animation-delay:1.7s}
+.service-btn:active{background:linear-gradient(180deg,rgba(67,43,20,.98),rgba(19,12,7,.98))}
+.service-btn:focus-visible{outline:3px solid #fff1bd;outline-offset:4px}
+.icon{width:22%;max-width:48px;min-width:27px;height:auto;flex:none;filter:drop-shadow(0 0 4px rgba(255,211,125,.35))}
+.copy{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05;white-space:nowrap}
+.main-label{font-size:clamp(15px,4.2vw,24px);font-weight:800;letter-spacing:.035em}
+.sub-label{font-size:clamp(11px,2.9vw,16px);font-weight:600;margin-top:5px;color:#f2d9a5}
+@keyframes goldBreath{0%,100%{box-shadow:inset 0 1px 0 rgba(255,244,211,.22),inset 0 -3px 8px rgba(0,0,0,.65),0 0 5px 1px rgba(238,174,72,.22);border-color:rgba(220,174,95,.78)}50%{box-shadow:inset 0 1px 0 rgba(255,250,225,.48),inset 0 -3px 8px rgba(0,0,0,.55),0 0 13px 3px rgba(255,203,111,.58),0 0 23px 5px rgba(214,145,43,.25);border-color:#ffe7ad}}
+@media(prefers-reduced-motion:reduce){.service-btn{animation:none}}
+</style></head><body>
+<main class="stage" aria-label="WIN86 客服入口">
+<img class="poster" src="background.png" alt="WIN86 皇家赌场客服背景">
+<a class="service-btn chat" href="https://tawk.to/chat/6b180d61f846d343cd78708b/1k9av8i3p" target="_blank" rel="noopener noreferrer" aria-label="打开 LIVE CHAT 在线客服">
+<svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M9 11h46v34H31L17 56v-11H9z" fill="none" stroke="#f8dfaa" stroke-width="4" stroke-linejoin="round"/><circle cx="22" cy="28" r="3.2" fill="#f8dfaa"/><circle cx="32" cy="28" r="3.2" fill="#f8dfaa"/><circle cx="42" cy="28" r="3.2" fill="#f8dfaa"/></svg>
+<span class="copy"><span class="main-label">LIVE CHAT</span><span class="sub-label">在线客服</span></span></a>
+<a class="service-btn whatsapp" href="https://wa.me/601126112500?text=Hi%20boss,%20wan%20join%20WIN86." target="_blank" rel="noopener noreferrer" aria-label="通过 WhatsApp 联系客服">
+<svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6C17.6 6 6 17.2 6 31c0 5.1 1.6 9.9 4.4 13.9L7 58l13.6-3.5A27 27 0 0 0 32 57c14.4 0 26-11.2 26-26S46.4 6 32 6Z" fill="none" stroke="#f8dfaa" stroke-width="4" stroke-linejoin="round"/><path d="M23 19c-1.5 0-3.5 3-3.5 5.8 0 5.7 7.8 15.1 15.6 17.9 3.4 1.2 7.3-.8 8.4-3.5.5-1.2-5.2-4.2-6.2-4.1l-3.1 2.4c-3.3-1.5-6.5-4.7-7.8-7.6l2-2.9c.4-1-2.8-8-4.2-8Z" fill="#f8dfaa"/></svg>
+<span class="copy"><span class="main-label">WHATSAPP</span><span class="sub-label">WhatsApp 客服</span></span></a>
+</main></body></html>
