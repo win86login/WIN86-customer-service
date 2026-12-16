@@ -11,13 +11,16 @@ html,body{margin:0;width:100%;height:100%;background:#160d06}
 body{display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:Arial,"Noto Sans SC",sans-serif}
 .stage{position:relative;width:min(100vw,56.25vh);height:min(177.7778vw,100vh);aspect-ratio:9/16;overflow:hidden;background:#160d06}
 .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
-.hotspot{position:absolute;left:4.3%;width:59.5%;border-radius:999px;display:block;outline:none;isolation:isolate;transform-origin:center}
-.chat{top:43.5%;height:11.1%}
-.whatsapp{top:57.3%;height:11.2%}
-.hotspot:focus-visible{outline:3px solid #fff2b0;outline-offset:4px}
-.hotspot::before{content:"";position:absolute;inset:-2px;border-radius:inherit;border:2px solid rgba(255,218,130,.88);box-shadow:0 0 8px 2px rgba(255,184,49,.42),0 0 15px 3px rgba(255,166,28,.22);animation:softBreath 3s ease-in-out infinite;pointer-events:none}
-.whatsapp::before{animation-delay:1.5s}
-@keyframes softBreath{0%,100%{opacity:.62;box-shadow:0 0 6px 1px rgba(255,184,49,.30),0 0 12px 2px rgba(255,166,28,.16);transform:scale(1)}50%{opacity:1;box-shadow:0 0 11px 3px rgba(255,221,130,.78),0 0 21px 5px rgba(255,166,28,.38);transform:scale(1.008)}}
+.hotspot{position:absolute;left:5.2%;width:60.2%;display:block;border:0;border-radius:999px;outline:none;background:transparent;isolation:isolate}
+.chat{top:44.0%;height:11.0%}
+.whatsapp{top:56.8%;height:12.5%}
+.hotspot:focus-visible{outline:2px solid rgba(255,231,166,.95);outline-offset:3px}
+.hotspot::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 9px 2px rgba(255,194,73,.34),0 0 18px 4px rgba(255,173,42,.20);opacity:.55;animation:softBreath 3.2s ease-in-out infinite;pointer-events:none}
+.whatsapp::before{animation-delay:1.6s}
+@keyframes softBreath{
+  0%,100%{opacity:.35;box-shadow:0 0 6px 1px rgba(255,194,73,.22),0 0 12px 2px rgba(255,173,42,.12)}
+  50%{opacity:1;box-shadow:0 0 13px 3px rgba(255,218,132,.58),0 0 25px 7px rgba(255,173,42,.34)}
+}
 @media(prefers-reduced-motion:reduce){.hotspot::before{animation:none!important}}
 @media(min-aspect-ratio:9/16){.stage{height:100vh;width:56.25vh}}
 </style>
@@ -28,17 +31,5 @@ body{display:flex;align-items:center;justify-content:center;overflow:hidden;font
   <a class="hotspot chat" href="https://tawk.to/chat/6b180d61f846d343cd78708b/1k9av8i3p" target="_blank" rel="noopener noreferrer" aria-label="打开在线客服 Live Chat"></a>
   <a class="hotspot whatsapp" href="https://wa.me/601126112500?text=Hi%20boss,%20wan%20join%20WIN86." target="_blank" rel="noopener noreferrer" aria-label="通过 WhatsApp 联系客服"></a>
 </main>
-<script>
-var Tawk_API = Tawk_API || {};
-var Tawk_LoadStart = new Date();
-(function(){
-  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-  s1.async=true;
-  s1.src='https://embed.tawk.to/6b180d61f846d343cd78708b/1k9av8i3p';
-  s1.charset='UTF-8';
-  s1.setAttribute('crossorigin','*');
-  s0.parentNode.insertBefore(s1,s0);
-})();
-</script>
 </body>
 </html>
